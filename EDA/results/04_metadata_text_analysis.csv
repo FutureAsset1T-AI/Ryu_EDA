@@ -1,0 +1,29 @@
+항목,값
+page_title 단어 수 - 최소값,1
+page_title 단어 수 - 최대값,19
+page_title 단어 수 - 평균값,3.90
+page_title 단어 수 - 중앙값,3.00
+page_title 누락 샘플,0
+page_title 누락 비율(%),0.00
+section_title 단어 수 - 최소값,1
+section_title 단어 수 - 최대값,17
+section_title 단어 수 - 평균값,2.10
+section_title 단어 수 - 중앙값,2.00
+section_title 누락 샘플,4652
+section_title 누락 비율(%),3.85
+original_sentence 단어 수 - 최소값,2
+original_sentence 단어 수 - 최대값,59
+original_sentence 단어 수 - 평균값,22.82
+original_sentence 단어 수 - 중앙값,21.00
+final_sentence 단어 수 - 최소값,1
+final_sentence 단어 수 - 최대값,53
+final_sentence 단어 수 - 평균값,14.81
+final_sentence 단어 수 - 중앙값,14.00
+편집 거리 - 최소값,0
+편집 거리 - 최대값,262
+편집 거리 - 평균값,46.63
+편집 거리 - 중앙값,35.00
+길이 차이 - 최소값,0
+길이 차이 - 최대값,48
+길이 차이 - 평균값,8.53
+길이 차이 - 중앙값,6.00
